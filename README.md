@@ -1,0 +1,2 @@
+# -ADVANCED-PLANT-DISEASE-DETECTION-USING-DEEP-LEARNING-TECHNIQUES
+This project is a Plant Disease Detection System developed using Deep Learning and Streamlit. The system detects whether a plant leaf is healthy or diseased by analyzing uploaded leaf images. The project uses Convolutional Neural Networks (CNN) for image classification and provides an easy-to-use web interface for real-time prediction.
